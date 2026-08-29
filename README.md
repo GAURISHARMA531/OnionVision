@@ -25,11 +25,10 @@ Concretely:
 ## Architecture
 
 ```
-app/
-  grading_engine.py   # OpenCV-based CV pipeline: segment -> measure -> score -> grade
-  db.py               # SQLite persistence: centers, configs, lots, assessments, disputes
-  main.py             # Flask REST API wiring it together
-uploads/              # stored onion images (audit trail)
+grading_engine.py
+db.py
+main.py
+uploads/
 requirements.txt
 ```
 
@@ -39,7 +38,7 @@ requirements.txt
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-python app/main.py              # starts on http://0.0.0.0:5000
+python main.py             # starts on http://0.0.0.0:5000
 ```
 
 The database (`onion_grading.db`) and an initial default grading config
